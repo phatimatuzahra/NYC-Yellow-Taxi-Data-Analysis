@@ -1,0 +1,15 @@
+Feature,Outliers,Percentage (%),Action
+passenger_count,573147,17.33,Kept
+trip_distance,402869,12.18,Kept
+PULocationID,0,0.0,Kept
+DOLocationID,0,0.0,Kept
+fare_amount,316110,9.56,Kept
+extra,42102,1.27,Kept
+mta_tax,35574,1.08,Kept
+tip_amount,171402,5.18,Kept
+tolls_amount,208597,6.31,Kept
+improvement_surcharge,38107,1.15,Kept
+total_amount,338015,10.22,Kept
+congestion_surcharge,668619,20.22,Kept
+Airport_fee,217281,6.57,Kept
+cbd_congestion_fee,0,0.0,Kept
