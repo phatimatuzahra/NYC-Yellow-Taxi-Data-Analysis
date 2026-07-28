@@ -1,7 +1,7 @@
 [project]
 name = "internship-task1"
 version = "0.1.0"
-description = "Add your description here"
+description = "description = "A Python project for cleaning, analysing, visualising, and generating business insights from the NYC Yellow Taxi January 2025 dataset.""
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
